@@ -4,6 +4,11 @@
 
 It is designed for teams or solo developers who use AI tools repeatedly across the same codebase and want those tools to start from curated project context instead of rediscovering the repository from scratch every time.
 
+## Choose a template
+
+- **Lightweight context:** Follow the existing installer instructions below for the three-file kit.
+- **Full project documentation:** Use the opt-in [living project template](templates/living-project/README.md) for agent rules, requirements, validation and upgrade tracking. The installer does not copy it.
+
 ## What This Solves
 
 Most AI tools are effective once they understand a repository, but that understanding is often rebuilt from zero in every new session. That creates several problems:
